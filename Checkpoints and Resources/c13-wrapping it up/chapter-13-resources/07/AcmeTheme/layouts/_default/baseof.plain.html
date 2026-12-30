@@ -1,5 +1,7 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
+    <title>{{ with .Title }}{{ . }} | {{ end }}{{ .Site.Title }}</title>
     <link rel="icon" 
       type="image/png" href="{{(
       (resources.Get "image/favicon.png" |
@@ -64,7 +66,7 @@
         <li><a href="{{.Permalink}}">{{.Name | humanize}}</a></li>
         {{end}} {{end}}
       </ul>
-      <center><small>{{$.Param "copyright" | markdownify}}</small></center>
+      <div style="text-align: center;"><small>{{$.Param "copyright" | markdownify}}</small></div>
     </footer>
   </body>
 </html>

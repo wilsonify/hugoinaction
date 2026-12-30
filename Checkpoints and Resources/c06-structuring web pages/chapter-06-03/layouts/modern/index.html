@@ -35,7 +35,7 @@
             {{if eq $i 0}}<thead>{{end}}
               <tr>
                 {{range $value}}
-                <td>{{.}}</td>
+                {{if eq $i 0}}<th>{{.}}</th>{{else}}<td>{{.}}</td>{{end}}
                 {{end}}
               </tr>
               {{if eq $i 0}}</thead>{{end}}

@@ -10,12 +10,12 @@ jobs:
   deploy:
     runs-on: ubuntu-18.04
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@7884fcad6b5d53d10323aee724dc68d8b9096a2e # v2.4.2
         with:
           fetch-depth: 0
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@8a6a8d5fd9fbc30f0d3ef0b5d8c7c652fa07c4bb # v2.6.0
         with:
           hugo-version: '0.91.2'
           extended: true
@@ -26,7 +26,7 @@ jobs:
           COMMENTS_TOKEN: ${{ secrets.COMMENTS_TOKEN }}
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@4c82c7262fae7c69e985454e2c815482877cc12a # v3.9.3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public

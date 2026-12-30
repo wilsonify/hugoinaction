@@ -28,7 +28,7 @@
           Acme Corporation
       </a>
         <span id="search">
-          <input type="search" placeholder="Search">
+          <input type="search" placeholder="Search" aria-label="Search">
         <div></div>
       </span>
       {{ partialCached "menu.html" (dict "Menu" site.Menus.main "Button" true) "main" }}

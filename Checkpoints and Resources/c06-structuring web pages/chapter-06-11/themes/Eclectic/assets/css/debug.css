@@ -162,10 +162,8 @@ table.debugprint td.value {
 
 /* Style the buttons that are used to open the tab content */
 .tab button {
-  background-color: inherit;
   display: inline-block;
   border: none;
-  outline: none;
   cursor: pointer;
   padding: 14px 20px;
   transition: 0.3s;

@@ -66,7 +66,7 @@ export default {
     }
 
     const info = cart.map(x => ({
-      ...x, price: parseFloat(products[x.name].Price),
+      ...x, price: Number.parseFloat(products[x.name].Price),
       cover: products[x.name].Cover
     }));
 

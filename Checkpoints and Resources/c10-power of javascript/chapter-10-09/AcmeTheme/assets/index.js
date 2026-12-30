@@ -3,7 +3,7 @@ import Search from "./search"
 
 function init() {
   FormHandler.init();
-  Search.init();
+  Search.init().catch(console.error);
 
 }
 

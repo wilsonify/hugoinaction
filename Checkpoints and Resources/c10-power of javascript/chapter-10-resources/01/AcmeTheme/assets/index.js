@@ -1,6 +1,6 @@
 function addFormHandler() {
   document.addEventListener('submit', async event => {
-    if (!event.target instanceof HTMLFormElement) { return; }
+    if (!(event.target instanceof HTMLFormElement)) { return; }
       event.preventDefault();
       const form = event.target;
       const data = new FormData(form);

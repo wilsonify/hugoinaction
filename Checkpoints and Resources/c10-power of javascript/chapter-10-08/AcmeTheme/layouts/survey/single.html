@@ -12,16 +12,16 @@
     <ol>
     {{ range $index, $item := .Params.survey }}
       <li>
-        <label for="question{{$index}}">{{$item.question}}</label>
+        <label for="{{if $item.answer}}question-select{{$index}}{{else}}question-input{{$index}}{{end}}">{{$item.question}}</label>
       {{if $item.answer}}  
-        <select id="question{{$index}}" name="question{{$index}}" required>
+        <select id="question-select{{$index}}" name="question{{$index}}" required>
           <option value=""></option>
           {{range $item.answer}}
             <option value="{{.}}" name="{{.}}">{{.}}</option>
           {{end}}
         </select>
       {{else}}
-        <input id="question{{$index}}" 
+        <input id="question-input{{$index}}" 
           name="question{{$index}}" type="text" required>
       {{end}}
       </li>

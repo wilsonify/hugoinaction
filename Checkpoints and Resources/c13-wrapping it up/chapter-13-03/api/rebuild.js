@@ -79,7 +79,7 @@ module.exports = {
       if (process.env.GITHUB_ACCESS_TOKEN) {
         /** Changes for multiple branches in GitHub begin **/
         const repos = [`GitHubPagesRebuild`, `GitHubPagesStore`, `GitHubPagesRebuild`];
-        for (repo of repos) {
+        for (const repo of repos) {
         /** Changes for multiple branches in GitHub end **/
           const response = await fetch(
             `https://api.github.com/repos/hugoinaction/${repo}/actions/workflows/gh-pages.yml/runs`,

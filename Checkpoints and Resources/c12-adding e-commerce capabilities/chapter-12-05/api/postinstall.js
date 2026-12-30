@@ -15,4 +15,7 @@ const path = require('path');
   ////////////////////////////////////////////////////////////////
   // End custom code for getting build details from Netlify.
   ////////////////////////////////////////////////////////////////
-})();
+})().catch((err) => {
+  console.error(err);
+  process.exitCode = 1;
+});

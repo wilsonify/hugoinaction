@@ -247,6 +247,7 @@
 {{ if $typeIsWeightedPage }}
 <!-- https://github.com/gohugoio/hugo/blob/master/hugolib/taxonomy.go -->
 <table>
+  <tr><th>Title</th><th>Weight</th></tr>
   {{ printf "<tr><td>%s</td><td>W:%d</td></tr>" .Page.Title .Weight | safeHTML }}
 </table>
 {{ end }}

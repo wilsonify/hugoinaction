@@ -67,8 +67,9 @@
             const copy = response.clone();
             caches.open(version + staticCacheName)
               .then(function (cache) {
-                cache.put(request, copy);
-              });
+                return cache.put(request, copy);
+              })
+              .catch(function () { });
             return response;
           })
           .catch(function () {

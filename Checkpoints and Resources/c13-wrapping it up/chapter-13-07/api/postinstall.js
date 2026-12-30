@@ -29,4 +29,7 @@ const path = require('path');
 
   await fs.writeFile(__dirname + "/result.json", JSON.stringify(data, null, 2));
 
-})();
+})().catch((err) => {
+  console.error(err);
+  process.exitCode = 1;
+});

@@ -57,7 +57,7 @@ module.exports = {
                 name: `${name}(${color})`,
                 images: [table[name].Cover],
               },
-              unit_amount: parseFloat(table[name].Price.trim()) * 100,
+              unit_amount: Number.parseFloat(table[name].Price.trim()) * 100,
             },
             quantity: 1,
           })

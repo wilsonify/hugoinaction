@@ -79,7 +79,7 @@
           div.innerHTML = '{{- default "There was an error sending this message. Please try again later" $.Site.Params.contact.responseError -}}'
         }
         contact.parentNode && contact.parentNode.replaceChild(div, contact);
-      })
+      }).catch(() => { });
     })
   }
 
@@ -352,7 +352,7 @@
         data: x,
         score: Object.keys(fields)
           .map(y => x._index[y].indexOf(key) !== -1 ? fields[y] : 0)
-          .reduce((a, b) => a + b)
+          .reduce((a, b) => a + b, 0)
       }))
         .filter(x => x.score > 0)
         .sort((a, b) =>
@@ -400,14 +400,14 @@
     }
   }
 
-new Search();
+window.search = new Search();
   // {{ end }}
   ///////////////////////////////////////////
   // Service Worker
   ///////////////////////////////////////////
   /*{{ if not hugo.IsServer  }}*/
   if ('serviceWorker' in navigator && window.location.pathname !== '/offline') {
-    navigator.serviceWorker.register('/sw.min.js', { scope: '/' });
+    navigator.serviceWorker.register('/sw.min.js', { scope: '/' }).catch(() => { });
   }
   /*{{ end }}*/
 

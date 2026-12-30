@@ -474,7 +474,7 @@
     h2 {
         &::before {
             content: "“";
-            font-family: _serif;
+            font-family: _serif, serif;
             font-size: 40px;
             padding-right: 10px;
             line-height: 15px;
@@ -488,9 +488,6 @@
         text-align: right;
         &:hover {
             transform: none
-        }
-        &::selected {
-            filter: none;
         }
     }
 

@@ -6,4 +6,7 @@ const path = require('path');
     path.resolve(__dirname, "./assets/image/line-awesome"));
   await fs.copy(path.resolve(__dirname, "./node_modules/include-media/dist/_include-media.scss"),
     path.resolve(__dirname, "./assets/scss/_include-media.scss"));
-})();
+})().catch((err) => {
+  console.error(err);
+  process.exitCode = 1;
+});

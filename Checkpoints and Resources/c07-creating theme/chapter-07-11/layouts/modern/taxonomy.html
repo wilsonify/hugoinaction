@@ -2,7 +2,7 @@
 {{define "body"}} 
 <main>
   <h1>{{$.CurrentSection.Data.Singular | humanize}} - {{.Title | humanize}}</h1>
-  <center>{{.Content}}</center>
+  <div style="text-align: center;">{{.Content}}</div>
   {{$pages := .RegularPages}}
   {{range .Sections}}
     {{$pages = append $pages .RegularPages}}

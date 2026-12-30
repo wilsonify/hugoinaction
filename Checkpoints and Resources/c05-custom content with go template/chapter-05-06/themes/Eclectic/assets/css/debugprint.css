@@ -43,7 +43,7 @@
 .debugprint th.key,
 .debugprint th.type,
 .debugprint th.value {
-    font-family: helvetica, arial, san-serif;
+    font-family: helvetica, arial, sans-serif;
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 1em;
