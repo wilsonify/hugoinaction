@@ -3,5 +3,9 @@ node_modules/
 .vscode/
 *.pdf
 public/
+**/public/
 _gen/
+**/resources/_gen/
+resources/_gen/
 .hugo_build.lock
+**/.hugo_build.lock
